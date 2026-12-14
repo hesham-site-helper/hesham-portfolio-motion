@@ -635,8 +635,9 @@ window.addEventListener("hashchange",route);route();
     if(e.key==='Enter'||e.key===' '){ ac(); }
   },{passive:true,capture:true});
 
-  document.addEventListener('pointerdown',function(e){
-    if(e.button>0) return;
+  /* the sound is for a tap, never for a scroll: 'click' only fires when the
+     gesture ends without the page moving, so dragging to scroll stays silent */
+  document.addEventListener('click',function(e){
     var el=e.target.closest&&e.target.closest(TARGETS);
     if(!el||el.disabled) return;
     if(el.closest('input,textarea,select')) return;
