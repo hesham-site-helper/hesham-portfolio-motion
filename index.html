@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en"><head><!-- build 2026-11-28-1245 --><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hesham Khalaf | Medical Video Editor</title>
+<meta name="description" content="Medical video editor and dental motion graphics designer. Reels, educational videos and clinic promos for doctors.">
+<style>
+:root{--bg:#0d0d0f;--card:#131419;--line:#25272f;--txt:#f3ead9;--mut:#a9a49b;--acc:#4d86ff;--acc2:#2a5fd6;--gold:#d9a24a}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+a{color:inherit}.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;background:#0d0d0fee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav a{text-decoration:none;margin-left:20px;color:var(--mut);font-size:15px}nav a:hover{color:var(--txt)}nav b{font-size:17px}
+.hero{padding:90px 0 60px}.tag{color:var(--acc);font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+h1{font-size:clamp(36px,6vw,64px);line-height:1.1;margin:12px 0 18px}p.lead{font-size:19px;color:var(--mut);max-width:640px}
+.btn{display:inline-block;background:linear-gradient(180deg,#5a93ff,#3366e0 55%,#2a56c2);color:#ffffff;font-weight:700;padding:13px 24px;border-radius:999px;text-decoration:none;margin:22px 12px 0 0}
+.btn{margin-bottom:12px}
+.btn.alt{background:transparent;color:var(--txt);border:1px solid var(--line)}
+section{padding:56px 0;border-top:1px solid var(--line)}h2{font-size:30px;margin:0 0 8px}.sub{color:var(--mut);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.grid.h{grid-template-columns:repeat(auto-fill,minmax(300px,520px))}
+.grid.v{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+@media(max-width:560px){.grid.v{grid-template-columns:repeat(2,1fr);gap:12px}.vid h3{font-size:14px;padding:10px 12px}}
+.vid{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.frame{aspect-ratio:16/9;background:linear-gradient(135deg,#16233d,#101219) center/cover no-repeat;position:relative}
+.frame.v{aspect-ratio:9/16}
+.frame .shade{position:absolute;inset:0;background:#0006}
+.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.play{position:absolute;inset:0;width:100%;border:0;background:none;color:var(--txt);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font-size:14px}
+.play span{width:60px;height:60px;border-radius:50%;background:var(--acc);color:#ffffff;display:grid;place-items:center;font-size:24px;padding-left:4px}
+.vid h3{font-size:16px;margin:0;padding:14px 16px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}.box h3{margin:0 0 10px}
+.pills{display:flex;flex-wrap:wrap;gap:10px}.pills span{border:1px solid var(--line);background:var(--card);padding:8px 16px;border-radius:999px;font-size:15px}
+ul{padding-left:20px;color:var(--mut)}footer{padding:36px 0;color:var(--mut);border-top:1px solid var(--line);font-size:14px}
+.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#04240f;font-weight:700;padding:14px 20px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px #0008;z-index:9}
+
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.fcard{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:pointer;transition:transform .15s,border-color .15s}
+.fcard:hover{transform:translateY(-3px);border-color:var(--acc)}
+.fcard .cov{aspect-ratio:4/3;background:#101219 center/cover no-repeat;position:relative}
+.fcard .cov img{width:100%;height:100%;object-fit:cover;display:block}
+.fcard .cov:after{display:none;content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,#0b1220dd)}
+.fcard .tt{padding:14px 16px}.fcard .tt b{display:block;font-size:18px}.fcard .tt span{color:var(--mut);font-size:14px}
+.back{display:inline-block;margin:0 0 18px;color:var(--acc);text-decoration:none;font-weight:600}
+.doc{margin:0 0 44px}.doc h3{font-size:22px;margin:0 0 4px}.part{margin:18px 0 8px;color:var(--mut);font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.row5{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.row5 .vid{min-width:0}
+.frame img.th{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.frame.h{aspect-ratio:16/9}
+.hint{position:absolute;left:6px;right:6px;bottom:6px;font-size:11px;text-align:center;color:#fff;background:#000a;border-radius:8px;padding:4px 6px;pointer-events:none;z-index:2}.vid h3{unicode-bidi:plaintext}
+@media(max-width:900px){.row5{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.row5{grid-template-columns:repeat(2,1fr);gap:10px}.fgrid{grid-template-columns:repeat(2,1fr);gap:12px}.fcard .tt b{font-size:15px}}
+
+.hero{padding:48px 0 40px}
+.herogrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px;align-items:center}
+.heroimg img{width:100%;height:auto;display:block;border-radius:22px;border:1px solid var(--line);box-shadow:0 0 0 6px #d9a24a1a,0 24px 70px #3d7bff40}
+.herotxt h1{font-size:clamp(40px,6vw,68px);margin:10px 0 8px}
+.lead2{font-size:clamp(20px,2.6vw,28px);font-weight:600;margin:0 0 14px;color:var(--acc)}
+.aboutgrid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:32px;align-items:start}
+.abouttxt p{color:var(--mut);font-size:17px;margin:0 0 16px}.abouttxt p:first-child{color:var(--txt);font-size:20px}
+.facts{display:grid;gap:14px}.fact{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:12px;padding:14px 18px}
+.fact b{display:block;font-size:19px}.fact span{color:var(--mut);font-size:14px}
+@media(max-width:820px){.herogrid{grid-template-columns:1fr;gap:24px}.heroimg{max-width:420px;margin:0 auto}.aboutgrid{grid-template-columns:1fr}.hero{padding-top:24px}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}.chips span{font-size:13px;color:var(--acc);background:#4d86ff14;border:1px solid #4d86ff44;border-radius:999px;padding:5px 12px}
+.heroimg{position:relative}.heroimg:before{content:"";position:absolute;inset:-18px;border-radius:30px;background:radial-gradient(circle at 30% 20%,#1d6fe055,transparent 70%);z-index:0}.heroimg img{position:relative;z-index:1}
+.facts{grid-template-columns:1fr 1fr;gap:14px}.fact{border-left:1px solid var(--line)!important;border-top:3px solid var(--acc);padding:18px!important;background:linear-gradient(160deg,#171b28,var(--card))!important}
+.fact i{display:block;font-style:normal;font-size:34px;font-weight:800;color:var(--acc);line-height:1.1;margin-bottom:6px}
+.abouttxt{border-left:3px solid var(--acc);padding-left:22px}
+@media(max-width:560px){.facts{grid-template-columns:1fr 1fr;gap:10px}.fact i{font-size:26px}.fact b{font-size:15px!important}.abouttxt{padding-left:16px}}
+body{background-image:radial-gradient(60vmax 45vmax at 92% 110%,rgba(61,123,255,.26),rgba(61,123,255,0) 65%),radial-gradient(45vmax 35vmax at -5% 105%,rgba(25,168,119,.10),rgba(25,168,119,0) 65%),radial-gradient(40vmax 28vmax at 100% -8%,rgba(217,162,74,.09),rgba(217,162,74,0) 65%),url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22420%22%20height%3D%22420%22%20viewBox%3D%220%200%20420%20420%22%20fill%3D%22none%22%20stroke%3D%22%234d86ff%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20opacity%3D%220.055%22%3E%0A%3Cg%20transform%3D%22translate%2840%2C40%29%22%3E%3Cpath%20d%3D%22M10%206c6-4%2012%200%2016%200s10-4%2016%200c6%206%202%2020-2%2030-2%208-4%2014-8%2014s-4-10-6-14c-2%204-2%2014-6%2014s-6-6-8-14C8%2026%204%2012%2010%206z%22/%3E%3C/g%3E%0A%3Cg%20transform%3D%22translate%28250%2C60%29%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%2244%22%20height%3D%2232%22%20rx%3D%226%22/%3E%3Cpath%20d%3D%22M18%209l12%207-12%207z%22/%3E%3C/g%3E%0A%3Cg%20transform%3D%22translate%28150%2C170%29%22%3E%3Cpath%20d%3D%22M16%200v44M-6%2022h44%22/%3E%3Crect%20x%3D%22-2%22%20y%3D%22-4%22%20width%3D%220%22%20height%3D%220%22/%3E%3C/g%3E%0A%3Cg%20transform%3D%22translate%28320%2C210%29%22%3E%3Cpath%20d%3D%22M0%2018h14l6-14%208%2030%206-16h14%22/%3E%3C/g%3E%0A%3Cg%20transform%3D%22translate%2830%2C250%29%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%2252%22%20height%3D%2234%22%20rx%3D%224%22/%3E%3Cpath%20d%3D%22M10%200v34M42%200v34M0%209h10M0%2017h10M0%2025h10M42%209h10M42%2017h10M42%2025h10%22/%3E%3C/g%3E%0A%3Cg%20transform%3D%22translate%28200%2C320%29%22%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%227%22/%3E%3Ccircle%20cx%3D%228%22%20cy%3D%2236%22%20r%3D%227%22/%3E%3Cpath%20d%3D%22M14%2012l30%2022M14%2032l30-22%22/%3E%3C/g%3E%0A%3Cg%20transform%3D%22translate%28330%2C340%29%22%3E%3Cpath%20d%3D%22M0%2040L30%2010l8%208L8%2048l-12%204z%22/%3E%3Cpath%20d%3D%22M26%2014l8%208%22/%3E%3C/g%3E%0A%3Cg%20transform%3D%22translate%28120%2C60%29%22%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2214%22%20r%3D%2213%22/%3E%3Cpath%20d%3D%22M14%206v8l6%204%22/%3E%3C/g%3E%0A%3Cg%20transform%3D%22translate%2860%2C160%29%22%3E%3Cpath%20d%3D%22M0%200h30v22H0zM8%2022v8h14v-8%22/%3E%3C/g%3E%0A%3C/svg%3E");background-attachment:fixed}
+.hero{position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:url("https://hesham-khalaf-lite.surge.sh/timeline.svg") center bottom/1100px 90px repeat-x;opacity:.55;pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+section{position:relative}
+h2:before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--acc);margin-right:12px;vertical-align:middle;opacity:.8}
+.hero{padding-bottom:110px!important}
+.btn{color:#fff!important}.btn.alt{color:var(--txt)!important}
+.tag{color:var(--gold)!important}
+.lead2{color:var(--txt)!important}
+.chips span{color:var(--gold);background:#d9a24a14;border-color:#d9a24a55}
+.fact i{color:var(--gold)!important}.fact{border-top-color:var(--gold)!important}
+.abouttxt{border-left-color:var(--gold)!important}
+h2:before{background:var(--gold)!important}
+section{border-top:0!important;background-image:linear-gradient(90deg,transparent,#d9a24a55,transparent);background-size:100% 1px;background-repeat:no-repeat}
+.fcard:hover{border-color:var(--gold)}
+.play span{color:#fff!important}
+nav{border-bottom-color:#d9a24a33!important}
+h1{color:var(--txt)}
+.igbio{display:grid;gap:4px;margin:12px 0 4px;padding-left:12px;border-left:2px solid var(--gold);color:var(--mut);font-size:15px;line-height:1.5}
+@media(min-width:821px){.herogrid{grid-template-columns:minmax(0,6fr) minmax(0,5fr)!important;gap:56px!important}.heroimg{display:none!important}.hero:before{content:"";position:absolute;top:0;bottom:0;right:0;width:56%;background:url(https://hesham-khalaf-lite.surge.sh/hero_wide.jpg) right top/cover no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent 0,transparent 16%,#000 42%);mask-image:linear-gradient(90deg,transparent 0,transparent 16%,#000 42%);z-index:0}}
+.ph-round{display:none}@media(max-width:820px){.heroimg .ph-full{display:none!important}.heroimg .ph-round{display:block;border-radius:50%!important;aspect-ratio:1;object-fit:cover;border:4px solid #d9a24a!important;box-shadow:0 0 0 10px #3d7bff22,0 0 70px #3d7bff66!important}.heroimg{max-width:300px!important}.heroimg:before{border-radius:50%!important;background:radial-gradient(circle,#3d7bff55,transparent 70%)!important}}
+.btn.ig,.btn.ig:hover{background:linear-gradient(45deg,#f9a03c 0%,#ee2a7b 45%,#8134af 80%,#515bd4 100%)!important;color:#fff!important;border:0!important}
+
+.facts{gap:16px!important}
+.fact{position:relative;overflow:hidden;border:1px solid #d9a24a33!important;border-top:1px solid #d9a24a66!important;border-radius:18px!important;padding:22px 20px 20px!important;background:radial-gradient(circle at 100% 0,#3d7bff26,transparent 55%),linear-gradient(160deg,#1b2030,#101219)!important;box-shadow:0 14px 34px #00000066,inset 0 1px 0 #ffffff12;transition:transform .25s,box-shadow .25s,border-color .25s}
+.fact:before{content:"";position:absolute;left:20px;right:20px;top:0;height:2px;background:linear-gradient(90deg,transparent,#e8b24f,transparent)}
+.fact:hover{transform:translateY(-4px);border-color:#d9a24a99!important;box-shadow:0 18px 40px #00000080,0 0 30px #3d7bff33}
+.fact .fi{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#7fa8ff;background:linear-gradient(145deg,#3d7bff30,#3d7bff0d);border:1px solid #3d7bff55;margin-bottom:14px}
+.fact i{font-size:40px!important;font-weight:800;letter-spacing:-.02em;background:linear-gradient(180deg,#ffe29a,#d9a24a);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;margin-bottom:6px!important}
+.fact b{font-size:17px!important;color:var(--txt)}
+.fact span{display:block;margin-top:3px;font-size:13px!important;color:var(--mut)}
+@media(max-width:560px){.fact{padding:16px 14px!important}.fact i{font-size:30px!important}.fact .fi{width:36px;height:36px;margin-bottom:10px}}
+@media(min-width:821px){.aboutgrid{grid-template-columns:1fr!important;gap:36px!important}.facts{grid-template-columns:repeat(4,1fr)!important}}
+@media(max-width:820px) and (min-width:561px){.facts{grid-template-columns:repeat(2,1fr)!important}}
+.fab{position:fixed;right:18px;bottom:18px;z-index:9;display:flex;gap:10px;align-items:center}.fab .wa{position:static!important}.fab .ig2{background:linear-gradient(45deg,#f9a03c,#ee2a7b 45%,#8134af 80%,#515bd4);color:#fff;font-weight:700;padding:14px 20px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px #0008}
+@media(max-width:420px){.fab{right:10px;bottom:12px;gap:8px}.fab .wa,.fab .ig2{padding:12px 15px;font-size:14px}}
+.fab{flex-direction:column-reverse;align-items:flex-end;gap:10px}
+.fab .ig2,.fab .wa{min-width:0}
+@media(max-width:560px){.facts{grid-template-columns:repeat(4,1fr)!important;gap:6px!important}.fact{padding:10px 6px 10px!important;border-radius:12px!important}.fact:before{left:8px;right:8px}.fact .fi{width:26px;height:26px;border-radius:8px;margin-bottom:6px}.fact .fi svg{width:14px;height:14px}.fact i{font-size:19px!important;margin-bottom:3px!important}.fact b{font-size:10.5px!important;line-height:1.2}.fact span{font-size:8.5px!important;line-height:1.25}}
+</style><style>html,body{overflow-x:clip;max-width:100%}@media(max-width:420px){nav .wrap{gap:6px}nav b{font-size:14.5px;white-space:nowrap}nav a{margin-left:9px;font-size:13px}}@media(max-width:350px){nav b{font-size:13px}nav a{margin-left:6px;font-size:12px}}</style><style>.frame{overflow:hidden}</style><style>.frame video.pv{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+.pbar{position:absolute;left:0;right:0;bottom:0;height:12px;background:#0008;cursor:pointer;z-index:3;display:flex;align-items:flex-end}
+.pbar i{display:block;height:4px;width:0;background:var(--acc)}
+.pmid{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:#000a;color:#fff;display:grid;place-items:center;font-size:20px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+.pmid.on{opacity:1}
+.pmute{position:absolute;top:6px;right:6px;width:32px;height:32px;border-radius:50%;border:0;background:#000a;color:#fff;font-size:15px;z-index:3;cursor:pointer}</style><style>#nl-badge-frame{display:none!important}video::-internal-media-controls-overlay-cast-button{display:none}</style><style>
+#intro{padding:40px 0 56px}#intro .wrap{max-width:980px}
+.introvid{position:relative;border-radius:18px;overflow:hidden;border:1px solid #d9a24a44;background:#000;box-shadow:0 0 0 6px #d9a24a14,0 24px 70px #3d7bff33;aspect-ratio:16/9}
+.introvid video{display:block;width:100%;height:100%;object-fit:contain;background:#000}
+@media(max-width:560px){#intro{padding:28px 0 40px}.introvid{border-radius:12px}}
+</style>
+<style>
+.btn.gold{background:linear-gradient(180deg,#f4d08a,#d9a24a 55%,#b5812f)!important;color:#1c1305!important;border:1px solid #f4d08a!important;box-shadow:0 8px 24px #d9a24a3d,inset 0 1px 0 #fff6}
+.btn.gold:hover{filter:brightness(1.06);box-shadow:0 10px 30px #d9a24a66}
+.cvmodal{position:fixed;inset:0;z-index:70;background:#08080bcc;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:18px}
+.cvmodal.on{display:flex}
+.cvbox{width:min(940px,100%);height:min(88vh,1180px);display:flex;flex-direction:column;background:#15161b;border:1px solid #d9a24a55;border-radius:16px;overflow:hidden;box-shadow:0 30px 80px #000c}
+.cvbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid #ffffff14;font-size:14px}
+.cvbar b{font-weight:700}
+.cvacts{display:flex;align-items:center;gap:10px}
+.cvacts a{color:#e8b24f;text-decoration:none;font-weight:600;font-size:13px}
+.cvacts a:hover{text-decoration:underline}
+.cvx{width:32px;height:32px;border-radius:50%;border:1px solid #ffffff26;background:#ffffff10;color:var(--txt);font-size:14px;line-height:1;cursor:pointer}
+.cvx:hover{background:#ffffff1f}
+.cvbody{flex:1;overflow:auto;background:#e9e9ec;-webkit-overflow-scrolling:touch}
+.cvpage{display:block;width:100%;height:auto}
+#cvframe{display:block;width:100%;height:100%;border:0;background:#fff}
+@media(max-width:560px){.cvmodal{padding:0}.cvbox{width:100%;height:100%;border-radius:0;border:0}.cvbar{padding:10px 12px}}
+.hero a[href="#/"]{box-shadow:0 8px 24px #4d86ff66,inset 0 1px 0 #ffffff66;text-shadow:0 0 10px #ffffff88}
+</style>
+<style id="mo-css">
+/* ===== scroll / reveal motion layer (added by Instinct) ===== */
+html.mo-on{scroll-behavior:auto}
+.mo-progress{position:fixed;top:0;left:0;height:2px;width:100%;transform:scaleX(0);transform-origin:0 50%;
+  background:linear-gradient(90deg,#8a6420,#d9a24a 40%,#f4d08a);z-index:8;pointer-events:none;will-change:transform;
+  box-shadow:0 0 10px #d9a24a66}
+
+/* reveal primitives */
+@keyframes moRise{from{opacity:0;transform:translate3d(0,30px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+@keyframes moRiseS{from{opacity:0;transform:translate3d(0,22px,0) scale(.965)}to{opacity:1;transform:translate3d(0,0,0) scale(1)}}
+@keyframes moPop{from{opacity:0;transform:translate3d(0,12px,0) scale(.86)}to{opacity:1;transform:translate3d(0,0,0) scale(1)}}
+.mo-on .rv,.mo-on .rv-s,.mo-on .rv-p{opacity:0}
+.mo-on .rv.in{animation:moRise .9s cubic-bezier(.22,1,.36,1) var(--d,0ms) both}
+.mo-on .rv-s.in{animation:moRiseS .95s cubic-bezier(.22,1,.36,1) var(--d,0ms) both}
+.mo-on .rv-p.in{animation:moPop .8s cubic-bezier(.22,1,.36,1) var(--d,0ms) both}
+
+/* nav + hero entrance */
+.mo-on nav{opacity:0;transform:translate3d(0,-10px,0);transition:opacity .7s ease,transform .7s ease,box-shadow .3s ease}
+.mo-on nav.mo-in{opacity:1;transform:none}
+nav.mo-sc{box-shadow:0 10px 30px #00000066}
+nav a{position:relative}
+nav a:after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:#e8b24f;
+  transform:scaleX(0);transform-origin:0 50%;transition:transform .3s cubic-bezier(.22,1,.36,1);opacity:.9}
+nav a:hover:after{transform:scaleX(1)}
+
+.mo-on .hero:before{opacity:0;transform:scale(1.06);transition:opacity 1.6s ease,transform 2s cubic-bezier(.22,1,.36,1)}
+.mo-on .hero.mo-in:before{opacity:1;transform:scale(1.02)}
+.mo-on .hero:after{background-position-x:var(--tx,0px)}
+.mo-on .herotxt{will-change:transform}
+
+/* section hairlines draw in from the middle */
+.mo-on section{background-image:none!important}
+.mo-on section::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;pointer-events:none;
+  background:linear-gradient(90deg,transparent,#d9a24a55 28%,#e8b24faa 50%,#d9a24a55 72%,transparent);
+  transform:scaleX(0);transition:transform 1.15s cubic-bezier(.22,1,.36,1) .05s}
+.mo-on section.mo-line::before{transform:scaleX(1)}
+
+@media (prefers-reduced-motion: reduce){
+  .mo-on .rv,.mo-on .rv-s,.mo-on .rv-p,.mo-on nav,.mo-on .hero:before{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  .mo-on section::before{transform:scaleX(1)!important;transition:none!important}
+  .mo-progress{display:none}
+}
+
+</style>
+</head><body>
+<nav><div class="wrap"><b>Hesham Khalaf</b><div><a href="#" onclick="location.hash='#/';document.getElementById('work').scrollIntoView();return false">Work</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+<header class="hero"><div class="wrap herogrid">
+<div class="heroimg"><img class="ph-full" src="https://hesham-khalaf-lite.surge.sh/hero_side.jpg" alt="Hesham Khalaf in a video studio" width="1200" height="1500"><img class="ph-round" src="https://hesham-khalaf-lite.surge.sh/hero_round_tight.jpg" alt="Hesham Khalaf" width="1000" height="1000"></div>
+<div class="herotxt">
+<div class="tag">Medical video editor &amp; dental motion graphics</div>
+<h1>Hesham Khalaf</h1>
+<p class="lead2">Medical content that patients understand and doctors are proud of.</p>
+<p class="lead">Dental student and video editor with 2 years of experience. Helping Doctors Create Better Content for Social Media, Personal Branding &amp; Attracting More Patients.</p>
+<div class="chips"><span>2 years editing</span><span>IDEX 2026 team</span><span>Sinai University</span></div>
+<a class="btn" href="#/" onclick="setTimeout(()=>document.getElementById('work').scrollIntoView(),50)">Watch my work</a><a class="btn gold" href="https://hesham-khalaf-lite.surge.sh/Hesham_Khalaf_CV.pdf" onclick="return openCV(event)">Download CV</a>
+</div></div></header>
+<section id="intro"><div class="wrap"><h2>Showreel</h2><p class="sub">A quick look at my work in 40 seconds.</p>
+<div class="introvid"><video src="https://hesham-khalaf-lite.surge.sh/showreel.mp4" poster="https://hesham-khalaf-lite.surge.sh/showreel.jpg" controls playsinline preload="metadata" width="1920" height="1080"></video></div></div></section>
+<section id="about"><div class="wrap"><h2>About me</h2>
+<div class="aboutgrid"><div class="abouttxt">
+<p>Hi, I'm Hesham. I'm a fourth-year dental student at Sinai University and a medical video editor.</p>
+<p>For the past 2 years I've edited Reels and educational videos for doctors across dental and other medical specialties. I'm also a video editor on the IDEX 2026 team. I cut and animate in Premiere Pro and After Effects, and I turn clinical topics into clear stories that patients follow.</p>
+<p>Because I study dentistry, I understand the clinical details behind each case. That keeps the content accurate, easy to follow and good to watch. I work closely with doctors and medical media agencies, write social media scripts, and deliver on schedule while studying full time.</p>
+</div>
+<div class="facts"><div class="fact"><div class="fi"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><i>2+</i><b>Years</b><span>editing medical content</span></div><div class="fact"><div class="fi"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 20h6"/></svg></div><i>'26</i><b>IDEX 2026</b><span>video editor on the team</span></div><div class="fact"><div class="fi"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3c-2.5 0-4 2-4 4.5 0 2 1 3.5 1.5 6 .5 3 1 7 2.5 7s1.5-4 3-4 1.5 4 3 4 2-4 2.5-7c.5-2.500 1.500-4 1.500-6C17 5 15.500 3 13 3c-1.500 0-2 .7-3 .7S8.500 3 7 3z" transform="translate(1.5 0)"/></svg></div><i>4th</i><b>Year dentistry</b><span>Sinai University</span></div><div class="fact"><div class="fi"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.500v5l4.500-2.500z"/></svg></div><i>Pr</i><b>Premiere &amp; After Effects</b><span>main tools</span></div></div>
+</div></div></section>
+<section id="work"><div class="wrap"><div id="app"></div></div></section>
+<section id="skills"><div class="wrap"><h2>Skills</h2><p class="sub">Tools and services</p>
+<div class="pills"><span>Adobe Premiere Pro</span><span>Adobe After Effects</span><span>Adobe Photoshop</span><span>CapCut</span><span>Canva</span><span>Dental motion graphics</span><span>Color grading</span><span>Sound cleanup</span><span>Subtitles &amp; captions</span><span>Instagram &amp; TikTok Reels</span></div></div></section>
+<section id="contact"><div class="wrap"><h2>Let's work together</h2><p class="sub">Doctors, clinics and medical agencies: message me with your idea.</p>
+<a class="btn" style="margin-top:0" href="https://wa.me/201550702060" target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn ig" style="margin-top:0" href="https://www.instagram.com/hesham_khalaf_1" target="_blank" rel="noopener">Instagram @hesham_khalaf_1</a></div></section>
+<footer><div class="wrap">&copy; Hesham Khalaf</div></footer>
+<div class="fab"><a class="ig2" href="https://www.instagram.com/hesham_khalaf_1" target="_blank" rel="noopener">Instagram</a><a class="wa" href="https://wa.me/201550702060" target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="cvmodal" id="cvmodal" aria-hidden="true">
+<div class="cvbox" role="dialog" aria-modal="true" aria-label="Hesham Khalaf CV">
+<div class="cvbar"><b>Hesham Khalaf &mdash; CV</b><div class="cvacts"><a href="https://hesham-khalaf-lite.surge.sh/Hesham_Khalaf_CV.pdf" download>Download PDF</a><button type="button" class="cvx" aria-label="Close" onclick="closeCV()">&#10005;</button></div></div>
+<div class="cvbody" id="cvbody"></div>
+</div></div>
+<script>
+(function(){var m=document.getElementById("cvmodal"),b=document.getElementById("cvbody"),loaded=false;
+function page(n){var im=new Image();im.className="cvpage";im.alt="Hesham Khalaf CV"+(n>1?" page "+n:"");
+im.onload=function(){b.appendChild(im);page(n+1)};
+im.onerror=function(){if(n===1){var fr=document.createElement("iframe");fr.id="cvframe";fr.title="Hesham Khalaf CV";fr.src="https://hesham-khalaf-lite.surge.sh/Hesham_Khalaf_CV.pdf";b.appendChild(fr)}};
+im.src="https://hesham-khalaf-lite.surge.sh/cv/page-"+n+".jpg"}
+window.openCV=function(ev){if(ev)ev.preventDefault();if(!loaded){page(1);loaded=true}m.classList.add("on");m.setAttribute("aria-hidden","false");document.documentElement.style.overflow="hidden";return false};
+window.closeCV=function(){m.classList.remove("on");m.setAttribute("aria-hidden","true");document.documentElement.style.overflow=""};
+m.addEventListener("click",function(e){if(e.target===m)closeCV()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.classList.contains("on"))closeCV()});})();
+</script>
+<script>
+const D=[{"key": "dental-motion-graphics", "name": "Dental Motion Graphics", "sub": "Animated explainers for dental procedures", "groups": [{"name": null, "vids": [{"t": "Final Case Dr Mohamed", "id": "056a283095c2"}, {"t": "DR. Medhat", "id": "f27b67aa29b2"}, {"t": "Final Morph", "id": "6703606e3932"}, {"t": "Dr. Mohamed Arafaat", "id": "0632ece7d398"}, {"t": "Final Composit Case", "id": "0507e21d7140"}, {"t": "Modern Dental Clinic -2", "id": "be71407984a3"}, {"t": "Modern Dental Clinic -3", "id": "6cf276281c34"}, {"t": "Modern Dental Clinic", "id": "cdf9d8c1189f"}, {"t": "ccc. Final", "id": "4536ab0282d2"}, {"t": "Dr. Amany 3", "id": "4b364c8474a5"}, {"t": "Dr. Amany Final", "id": "d8df0b65d269"}, {"t": "Dr. Medhat Implant Video", "id": "f013da7a08e7"}]}]}, {"key": "medical-videos", "name": "Medical Videos", "sub": "Reels and educational videos made for doctors", "doctors": [{"name": "Dr. Ahmed Halim", "groups": [{"name": null, "vids": [{"t": "الدكتور احمد حليم ايوب", "id": "880cf7fdaa3e"}]}]}, {"name": "Dr. Amira Medhat", "groups": [{"name": null, "vids": [{"t": "الحاجة الساقعة", "id": "29ada6160067"}, {"t": "الخراج", "id": "1781d3a751b9"}, {"t": "السن الدائم فاينل", "id": "59427778adba"}, {"t": "الطربوش فاينل", "id": "45188229df05"}, {"t": "الفرشاة والمعجون", "id": "0cf740aecaf7"}, {"t": "فرشاة الاسنان", "id": "f96f871790e3"}, {"t": "نزيف اللثة", "id": "99e02f3d5e9c"}]}]}, {"name": "Dr. Yaseer Badran", "groups": [{"name": "Part 1", "vids": [{"t": "التدخين", "id": "9bff795477a9"}, {"t": "الحبة الي هتشريها", "id": "8944fc26c37d"}]}, {"name": "Part 2", "vids": [{"t": "القلق", "id": "2efe1108cb7b"}, {"t": "مريض السكر", "id": "3cd78101b994"}]}, {"name": "Part 3", "vids": [{"t": "اكتر حاجة بتزود الضعف الجنسي", "id": "7467d3dc1adb"}, {"t": "الحبة الشهيرة", "id": "9365a8f9c051"}]}, {"name": "Part 4", "vids": [{"t": "الدعامة الحل الامثل", "id": "5e4e580ee8f0", "h": 1}, {"t": "المنشطات", "id": "21d5d7719462", "h": 1}]}, {"name": "Part 5", "vids": [{"t": "الجراحة الناجحة 22 mp4", "id": "6fc8bb1bd947", "h": 1}, {"t": "عملية في ساعة", "id": "a27d2481f504", "h": 1}]}, {"name": "Part 6", "vids": [{"t": "الدعامة الهيدروليكية بتسبب انتصاب صباحي", "id": "1e6d791a1f6b", "h": 1}, {"t": "ازاي الدعامة الهيدروليكية بتشتغل", "id": "59743627b7d6"}]}]}, {"name": "Dr. Mahmoud Abo Elnaser", "groups": [{"name": "Part 1", "vids": [{"t": "أصعب قرار جراحي الختان", "id": "061e02482b14"}, {"t": "التعريف", "id": "e590bd5d7479"}]}, {"name": "Part 2", "vids": [{"t": "اتساع الكلي والحالب", "id": "37362a42d462"}, {"t": "اسباب اتساع الكلي", "id": "52302c034727"}]}, {"name": "Part 3", "vids": [{"t": "أخطر مشكلة الصمام الخلفي لمجري البول", "id": "97b645198852"}, {"t": "التبول الليلي", "id": "802b9674cb0c"}]}, {"name": "Part 4", "vids": [{"t": "إعوجاج العضو الذكري", "id": "120408382157"}, {"t": "العضو الذكري المدفون", "id": "213a84e687a3"}]}, {"name": "Part 5", "vids": [{"t": "ازاي الام تعرف ان ابنها عنده مشكلة", "id": "e6afd21b3ead"}, {"t": "اغرب حالة جات العيادة", "id": "e87f72bce333"}]}]}, {"name": "Dr. Mohamed El Toukhy", "groups": [{"name": "Case Discussion", "vids": [{"t": "Ahmed", "id": "eb8e172a1d4e"}, {"t": "Boshra", "id": "a54ff0526ee5"}, {"t": "Mariam", "id": "bf394ce0bf24"}, {"t": "ZAHRA", "id": "217e82e77509"}]}, {"name": "New videos", "vids": [{"t": "Final Clinic Dr. El Toukhy", "id": "7293ae60c01b"}, {"t": "Final Dr El Toukhy", "id": "57c74f70cefc"}]}]}]}, {"key": "idex-2026", "name": "IDEX 2026", "sub": "Conference coverage as part of the IDEX 2026 team", "groups": [{"name": null, "vids": [{"t": "Abo elfadl booth", "id": "5dc405b41217"}, {"t": "ABO ELFADL LECTURE", "id": "5c1c96526d23"}, {"t": "dr ahmed workshop", "id": "8475d972be32"}, {"t": "dr hesham", "id": "2b9f53463398"}, {"t": "Dr maged zohdy reveiew", "id": "4ba167b963cd"}, {"t": "Dr mostaf nabil", "id": "6de97b66f7b7"}, {"t": "dr shams", "id": "78b76b9b160d"}, {"t": "Dr soilman booth", "id": "3123264f11d3"}, {"t": "Dr soilman review newmp4", "id": "05681f4ea94a"}, {"t": "DR ZOHDY LECTURE", "id": "7802ade22064"}, {"t": "Dr.omar tarek", "id": "548d286266d5"}, {"t": "karim hamdy workshop", "id": "2ead1a810303"}, {"t": "mostafa nabil 2", "id": "2fe1c860fdab"}, {"t": "د شمس", "id": "8d7ad1a8a4d1"}]}]}, {"key": "bue-promo", "name": "BUE Promo", "sub": "Promo video for the British University in Egypt", "groups": [{"name": null, "vids": [{"t": "BUE PROMO", "id": "5c32a2f03ec4", "h": 1}]}]}];
+const app=document.getElementById("app");
+const th=id=>`https://drive.google.com/thumbnail?id=${id}&sz=w400`;
+const count=f=>f.doctors?f.doctors.reduce((n,d)=>n+d.groups.reduce((m,g)=>m+g.vids.length,0),0):f.groups.reduce((n,g)=>n+g.vids.length,0);
+const first=f=>f.key=="dental"?"1WcXEGINhkUq75QOqR7A6e_OcjyLqfNEG":f.doctors?f.doctors[0].groups[0].vids[0].id:f.groups[0].vids[0].id;
+function vid(v){const d=document.createElement("div");d.className="vid";
+const f=document.createElement("div");f.className="frame";
+const im=new Image();im.className="th";im.loading="lazy";im.alt="";im.src="https://hesham-khalaf-lite.surge.sh/thumbs/"+v.id+".jpg";im.onerror=()=>{im.onerror=null;im.src=th(v.id)};
+f.classList.add(v.h?"h":"v");
+f.appendChild(im);
+const sh=document.createElement("div");sh.className="shade";f.appendChild(sh);
+const b=document.createElement("button");b.className="play";b.setAttribute("aria-label","Play "+v.t);b.innerHTML="<span>&#9654;</span>Play";f.appendChild(b);
+b.onclick=(ev)=>{ev.stopPropagation();const t=f.querySelector(".th");f.innerHTML="";const vd=document.createElement("video");vd.src="https://hesham-khalaf-lite.surge.sh/v/"+v.id+".mp4";vd.playsInline=true;vd.setAttribute("playsinline","");vd.preload="auto";vd.poster="https://hesham-khalaf-lite.surge.sh/thumbs/"+v.id+".jpg";vd.className="pv";vd.disableRemotePlayback=true;f.appendChild(vd);
+const bar=document.createElement("div");bar.className="pbar";const fill=document.createElement("i");bar.appendChild(fill);f.appendChild(bar);
+const mid=document.createElement("div");mid.className="pmid";mid.innerHTML="&#10074;&#10074;";f.appendChild(mid);
+const mu=document.createElement("button");mu.className="pmute";mu.setAttribute("aria-label","Sound");mu.innerHTML="&#128266;";f.appendChild(mu);
+document.querySelectorAll("video.pv").forEach(o=>{if(o!==vd)o.pause()});
+vd.play().catch(()=>{});
+vd.onplay=()=>{mid.classList.remove("on")};vd.onpause=()=>{mid.innerHTML="&#9654;";mid.classList.add("on")};
+vd.ontimeupdate=()=>{fill.style.width=(vd.currentTime/vd.duration*100||0)+"%"};
+f.onclick=e=>{if(e.target===mu||e.target.closest(".pbar"))return;vd.paused?vd.play():vd.pause()};
+mu.onclick=e=>{e.stopPropagation();vd.muted=!vd.muted;mu.innerHTML=vd.muted?"&#128263;":"&#128266;"};
+bar.onclick=e=>{e.stopPropagation();const r=bar.getBoundingClientRect();vd.currentTime=(e.clientX-r.left)/r.width*vd.duration};
+vd.onended=()=>{mid.innerHTML="&#9654;";mid.classList.add("on")}};
+d.appendChild(f);const h=document.createElement("h3");h.textContent=v.t;h.dir="auto";d.appendChild(h);return d}
+function row(vs){const g=document.createElement("div");g.className="row5";vs.forEach(v=>g.appendChild(vid(v)));return g}
+function home(){app.innerHTML=`<h2>Selected work</h2><p class="sub">Choose a folder to watch the videos.</p>`;
+const g=document.createElement("div");g.className="fgrid";
+D.forEach(f=>{const a=document.createElement("a");a.className="fcard";a.href="#/"+f.key;
+a.innerHTML=`<div class="cov"><img loading="lazy" alt="" src="https://hesham-khalaf-lite.surge.sh/covers/${f.key}.jpg"></div><div class="tt"><b>${f.name}</b><span>${count(f)} ${count(f)==1?"video":"videos"}</span></div>`;g.appendChild(a)});
+app.appendChild(g)}
+function folder(k){const f=D.find(x=>x.key==k);if(!f)return home();
+app.innerHTML=`<a class="back" href="#work-top">&larr; All folders</a><h2>${f.name}</h2><p class="sub">${f.sub}</p>`;
+app.querySelector(".back").href="#/";
+if(f.doctors){f.doctors.forEach(d=>{const w=document.createElement("div");w.className="doc";w.innerHTML=`<h3>${d.name}</h3>`;
+d.groups.forEach(g=>{if(g.name){const p=document.createElement("div");p.className="part";p.textContent=g.name;w.appendChild(p)}w.appendChild(row(g.vids))});app.appendChild(w)})}
+else f.groups.forEach(g=>app.appendChild(row(g.vids)))}
+function route(){const k=location.hash.replace(/^#\/?/,"");const w=document.getElementById("work");
+if(["about","skills","contact","work"].includes(k))return;
+k&&D.some(x=>x.key==k)?folder(k):home();if(k||document.body.dataset.r)window.scrollTo({top:w.offsetTop-60});document.body.dataset.r=1}
+window.addEventListener("hashchange",route);route();
+</script><script id="mo-js">
+/* ===== scroll / reveal motion layer (added by Instinct) ===== */
+(function(){
+  var d=document, doc=d.documentElement;
+  try{ if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; }catch(e){}
+  if(!('IntersectionObserver' in window)) return;
+  doc.classList.add('mo-on');
+
+  var bar=d.createElement('div'); bar.className='mo-progress'; d.body.appendChild(bar);
+
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(!e.isIntersecting) return;
+      io.unobserve(e.target);
+      reveal(e.target);
+    });
+  },{rootMargin:'0px 0px -9% 0px',threshold:0.01});
+
+  function reveal(el){
+    var delay=parseFloat(el.getAttribute('data-d')||0);
+    el.classList.add('in');
+    var kill=delay+1150;
+    setTimeout(function(){
+      el.classList.remove('rv','rv-s','rv-p','in');
+      el.removeAttribute('data-d'); el.style.removeProperty('--d');
+    },kill);
+  }
+
+  function mark(el,cls,delay){
+    if(!el||el.nodeType!==1||el.hasAttribute('data-mo')) return;
+    el.setAttribute('data-mo','1');
+    el.classList.add(cls||'rv');
+    if(delay){ var ms=Math.round(delay); el.setAttribute('data-d',String(ms)); el.style.setProperty('--d',ms+'ms'); }
+    io.observe(el);
+  }
+  function group(sel,cls,base,step,cap){
+    var els=[].slice.call(d.querySelectorAll(sel));
+    els.forEach(function(el,i){
+      if(el.hasAttribute('data-mo')) return;
+      var n=(cap!=null&&i>cap)?cap:i;
+      mark(el,cls||'rv',(base||0)+n*(step||70));
+    });
+  }
+
+  /* ---------- static parts of the page ---------- */
+  var nav=d.querySelector('nav');
+  if(nav) setTimeout(function(){nav.classList.add('mo-in');},40);
+
+  var hero=d.querySelector('.hero');
+  if(hero){
+    setTimeout(function(){hero.classList.add('mo-in');},30);
+    mark(d.querySelector('.hero .tag'),'rv',80);
+    mark(d.querySelector('.hero h1'),'rv',170);
+    mark(d.querySelector('.hero .lead2'),'rv',250);
+    mark(d.querySelector('.hero p.lead'),'rv',330);
+    mark(d.querySelector('.hero .chips'),'rv',410);
+    var hb=d.querySelectorAll('.hero .btn');
+    for(var i=0;i<hb.length;i++) mark(hb[i],'rv',490+i*70);
+  }
+
+  var secs=d.querySelectorAll('section');
+  for(var s=0;s<secs.length;s++){
+    (function(sec){
+      var h2=sec.querySelector('h2'), sub=sec.querySelector('.sub');
+      mark(h2,'rv',0); mark(sub,'rv',70);
+      var line=new IntersectionObserver(function(en){
+        en.forEach(function(e){ if(e.isIntersecting){ sec.classList.add('mo-line'); line.disconnect(); } });
+      },{rootMargin:'0px 0px -12% 0px'});
+      line.observe(sec);
+    })(secs[s]);
+  }
+
+  group('.abouttxt p','rv',0,90,6);
+  group('.facts .fact','rv',120,90,6);
+  group('.introvid','rv-s',60,0,0);
+  group('#contact .btn','rv',60,90,3);
+  group('footer .wrap','rv',0,0,0);
+
+  /* ---------- parts that re-render on route change ---------- */
+  function dynamic(){
+    group('.fgrid .fcard','rv',0,80,6);
+    var rows=d.querySelectorAll('.row5');
+    for(var r=0;r<rows.length;r++){
+      var kids=rows[r].children;
+      for(var k=0;k<kids.length;k++) mark(kids[k],'rv',Math.min(k,5)*45);
+    }
+    group('.doc h3','rv',0,0,0);
+    group('.doc .part','rv',0,0,0);
+    group('.back','rv',0,0,0);
+    group('.pills span','rv-p',0,32,10);
+  }
+  dynamic();
+
+  var app=d.getElementById('app');
+  if(app && 'MutationObserver' in window){
+    new MutationObserver(function(){ dynamic(); }).observe(app,{childList:true,subtree:true});
+  }
+
+  /* ---------- scroll-driven bits ---------- */
+  var herotxt=d.querySelector('.herotxt'), ticking=false;
+  function frame(){
+    ticking=false;
+    var st=window.pageYOffset||doc.scrollTop||0;
+    var max=Math.max(1,doc.scrollHeight-window.innerHeight);
+    bar.style.transform='scaleX('+(st/max>1?1:st/max)+')';
+    if(nav) nav.classList.toggle('mo-sc',st>6);
+    if(hero && herotxt && window.innerWidth>820 && st<1400){
+      herotxt.style.transform='translate3d(0,'+(st*0.07).toFixed(1)+'px,0)';
+      hero.style.setProperty('--tx',(-st*0.22).toFixed(1)+'px');
+    }
+  }
+  function onScroll(){ if(!ticking){ ticking=true; requestAnimationFrame(frame); } }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  frame();
+})();
+
+</script>
+</body></html>
