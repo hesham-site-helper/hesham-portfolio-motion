@@ -137,6 +137,7 @@ h1{color:var(--txt)}
 @media(max-width:560px){.cvmodal{padding:0}.cvbox{width:100%;height:100%;border-radius:0;border:0}.cvbar{padding:10px 12px}}
 .hero a[href="#/"]{box-shadow:0 8px 24px #4d86ff66,inset 0 1px 0 #ffffff66;text-shadow:0 0 10px #ffffff88}
 </style>
+<script>try{document.documentElement.classList.add("mo-px-pending")}catch(e){}</script>
 <style id="mo-css">
 /* ===== scroll / reveal motion layer v2 (added by Instinct) ===== */
 :root{--mo-ease:cubic-bezier(.16,1,.3,1)}
@@ -182,6 +183,19 @@ nav a:hover:after{transform:scaleX(1)}
 
 /* ---------- hero ---------- */
 .mo-on .hero:before{opacity:0;animation:moHeroIn 2.1s var(--mo-ease) .1s both;background-position-y:var(--py,0px)}
+.mo-px-pending .hero:before{opacity:0!important;animation:none!important}
+.mo-px-pending .heroimg .ph-round{opacity:0!important}
+.mo-on .hero.mo-px:before{opacity:0;animation:none}
+.mo-on .hero.mo-px-done:before{opacity:1;animation:none;transition:opacity .4s ease}
+.mo-on .heroimg .ph-round{opacity:0;transition:opacity .4s ease}
+.mo-on .heroimg.mo-px-done .ph-round{opacity:1}
+.mo-px-canvas{position:absolute;top:0;bottom:0;right:0;width:56%;z-index:0;pointer-events:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,transparent 16%,#000 42%);mask-image:linear-gradient(90deg,transparent 0,transparent 16%,#000 42%)}
+.mo-px-canvas.round{left:0;top:0;right:auto;bottom:auto;width:100%;height:100%;border-radius:50%;
+  -webkit-mask-image:none;mask-image:none;z-index:2}
+.heroimg.mo-px{position:relative}
+.heroimg.mo-px .ph-round{border-color:#d9a24a}
+
 .mo-on .hero:after{background-position-x:var(--tx,0px)}
 .mo-on .herotxt{will-change:transform}
 .hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .06em .12em;margin:0 -.06em}
@@ -538,6 +552,104 @@ window.addEventListener("hashchange",route);route();
   if(app && 'MutationObserver' in window){
     new MutationObserver(function(){ dynamic(); }).observe(app,{childList:true,subtree:true});
   }
+
+
+  /* ---------- hero photo: pixel resolve ---------- */
+  (function(){
+    var heroEl=d.querySelector('.hero');
+    if(!heroEl) return;
+    var wide=window.innerWidth>820;
+    var src=null, boxEl=null, cls='mo-px-canvas';
+    if(wide){
+      var bg=getComputedStyle(heroEl,'::before').backgroundImage||'';
+      var m=bg.match(/url\("?([^")]+)"?\)/);
+      if(!m) return;
+      src=m[1]; boxEl=heroEl;
+    }else{
+      var img=d.querySelector('.heroimg .ph-round');
+      if(!img) return;
+      src=img.getAttribute('src'); boxEl=d.querySelector('.heroimg');
+      cls='mo-px-canvas round';
+      boxEl.classList.add('mo-px');
+    }
+    if(!src) return;
+    heroEl.classList.add('mo-px');
+
+    var cv=d.createElement('canvas'); cv.className=cls;
+    cv.style.position='absolute'; cv.style.top='0'; cv.style.pointerEvents='none';
+    boxEl.appendChild(cv);
+    var ctx=cv.getContext('2d'), off=d.createElement('canvas'), octx=off.getContext('2d');
+    var im=new Image();
+    var done=false;
+
+    function size(){
+      var r;
+      if(wide){
+        var hr=heroEl.getBoundingClientRect();
+        var cw=Math.round(hr.width*0.56), ch=Math.round(hr.height);
+        cv.style.width=cw+'px'; cv.style.height=ch+'px'; cv.style.left=(Math.round(hr.width)-cw)+'px';
+        r={width:cw,height:ch};
+      }else{
+        var ir=boxEl.getBoundingClientRect();
+        cv.style.width=Math.round(ir.width)+'px'; cv.style.height=Math.round(ir.height)+'px';
+        cv.style.left='0';
+        r={width:ir.width,height:ir.height};
+      }
+      var dpr=Math.min(window.devicePixelRatio||1,1.5);
+      cv.width=Math.max(2,Math.round(r.width*dpr));
+      cv.height=Math.max(2,Math.round(r.height*dpr));
+      return {w:cv.width,h:cv.height};
+    }
+    var dim=size();
+
+    function coverDraw(c,w,h,sm){
+      var s=Math.max(w/im.naturalWidth,h/im.naturalHeight);
+      var dw=im.naturalWidth*s, dh=im.naturalHeight*s;
+      c.imageSmoothingEnabled=!!sm;
+      c.drawImage(im,(w-dw)/2,(h-dh)/2,dw,dh);
+    }
+
+    function finish(){
+      if(done) return; done=true;
+      heroEl.classList.add('mo-px-done');
+      if(boxEl!==heroEl) boxEl.classList.add('mo-px-done');
+      doc.classList.remove('mo-px-pending');
+      ctx.imageSmoothingEnabled=true;
+      ctx.clearRect(0,0,dim.w,dim.h);
+      coverDraw(ctx,dim.w,dim.h,true);
+      setTimeout(function(){
+        cv.style.transition='opacity .35s ease';
+        cv.style.opacity='0';
+        setTimeout(function(){ if(cv.parentNode) cv.parentNode.removeChild(cv); },380);
+      },90);
+    }
+
+    im.onload=function(){
+      dim=size();
+      setTimeout(function(){ dim=size(); },60);
+      var t0=performance.now(), DUR=1750;
+      function frame(now){
+        if(done) return;
+        var p=Math.min(1,(now-t0)/DUR);
+        var e=1-Math.pow(1-p,3);
+        var block=Math.max(1,Math.round(1+52*Math.pow(1-e,2.1)));
+        cv.style.opacity=String(Math.min(1,0.25+p*5));
+        if(block<=2){ finish(); return; }
+        var w=Math.max(3,Math.round(dim.w/block)), h=Math.max(3,Math.round(dim.h/block));
+        off.width=w; off.height=h;
+        coverDraw(octx,w,h,true);
+        ctx.imageSmoothingEnabled=false;
+        ctx.clearRect(0,0,dim.w,dim.h);
+        ctx.drawImage(off,0,0,w,h,0,0,dim.w,dim.h);
+        requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+      setTimeout(finish, DUR+400);
+    };
+    im.onerror=function(){ if(cv.parentNode) cv.parentNode.removeChild(cv); heroEl.classList.add('mo-px-done'); if(boxEl!==heroEl) boxEl.classList.add('mo-px-done'); doc.classList.remove('mo-px-pending'); };
+    setTimeout(function(){ if(doc.classList.contains('mo-px-pending')){ heroEl.classList.add('mo-px-done'); if(boxEl!==heroEl) boxEl.classList.add('mo-px-done'); doc.classList.remove('mo-px-pending'); } },2600);
+    im.src=src;
+  })();
 
   /* ---------- opening a folder is a cut ---------- */
   var busy=false, sweep=null, pendingEnter=false;
