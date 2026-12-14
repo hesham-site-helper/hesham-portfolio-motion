@@ -252,6 +252,20 @@ nav a:hover:after{transform:scaleX(1)}
 .pills span svg{width:13px;height:13px;color:#e8b24f;opacity:.9}
 .pills span:hover{transform:translateY(-3px);border-color:#d9a24a88;color:#f7e7c6;box-shadow:0 10px 24px #00000066}
 
+
+/* ---------- folder transition: a cut, like a timeline wipe ---------- */
+#app{transition:opacity .26s ease,transform .3s var(--mo-ease),filter .26s ease}
+.mo-on #app.mo-leave{opacity:0;transform:translate3d(0,-16px,0) scale(.985);filter:blur(3px)}
+.mo-sweep{position:fixed;inset:0;z-index:60;pointer-events:none;transform:translateX(-101%);
+  background:linear-gradient(100deg,#0d0d0f 0%,#12111a 46%,#1a1712 50%,#12111a 54%,#0d0d0f 100%)}
+.mo-sweep:after{content:"";position:absolute;top:0;bottom:0;right:0;width:3px;
+  background:linear-gradient(180deg,transparent,#f0c274,#f7dca6,#f0c274,transparent);box-shadow:0 0 26px #d9a24aaa}
+.mo-sweep.run{animation:moSweep .78s cubic-bezier(.76,0,.24,1) both}
+@keyframes moSweep{0%{transform:translateX(-101%)}48%,52%{transform:translateX(0)}100%{transform:translateX(101%)}}
+.mo-on .fcard.mo-press{transform:scale(.972)!important;border-color:#e8b24f!important;box-shadow:0 0 0 1px #e8b24f88,0 20px 44px #000000aa!important}
+.fcard .cov:before{content:"";position:absolute;inset:0;z-index:2;background:radial-gradient(circle at 50% 50%,#e8b24f55,transparent 65%);opacity:0;transition:opacity .35s ease}
+.mo-on .fcard.mo-press .cov:before{opacity:1}
+
 /* ---------- misc ---------- */
 .fab .wa,.fab .ig2{transition:transform .3s var(--mo-ease),box-shadow .3s}
 .fab .wa:hover,.fab .ig2:hover{transform:translateY(-3px)}
@@ -363,9 +377,6 @@ window.addEventListener("hashchange",route);route();
 /* ===== scroll / reveal motion layer v2 (added by Instinct) ===== */
 (function(){
   var d=document, doc=d.documentElement;
-  try{ if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; }catch(e){}
-  if(!('IntersectionObserver' in window)) return;
-  doc.classList.add('mo-on');
 
   var S='xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"';
   var IC={
@@ -435,6 +446,11 @@ window.addEventListener("hashchange",route);route();
     hero.insertAdjacentHTML('beforeend','<div class="mo-cue">scroll<svg '+S+'><path d="M6 9.5l6 6 6-6"/></svg></div>');
   }
 
+  /* icons are added before this gate so they never depend on motion settings */
+  try{ if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; }catch(e){ return; }
+  if(!('IntersectionObserver' in window)) return;
+  doc.classList.add('mo-on');
+
   /* ---------- progress bar ---------- */
   var bar=d.createElement('div'); bar.className='mo-progress'; d.body.appendChild(bar);
 
@@ -502,6 +518,11 @@ window.addEventListener("hashchange",route);route();
 
   /* dynamic (route) content */
   function dynamic(){
+    if(pendingEnter){
+      pendingEnter=false;
+      var a2=d.getElementById('app');
+      if(a2){ a2.classList.remove('mo-enter'); void a2.offsetWidth; }
+    }
     group('.fgrid .fcard','rv-s',0,90,6);
     [].forEach.call(d.querySelectorAll('.row5'),function(row){
       [].forEach.call(row.children,function(el,k){ mark(el,'rv-s',Math.min(k,5)*65); });
@@ -517,6 +538,32 @@ window.addEventListener("hashchange",route);route();
   if(app && 'MutationObserver' in window){
     new MutationObserver(function(){ dynamic(); }).observe(app,{childList:true,subtree:true});
   }
+
+  /* ---------- opening a folder is a cut ---------- */
+  var busy=false, sweep=null, pendingEnter=false;
+  function sweepEl(){
+    if(!sweep){ sweep=d.createElement('div'); sweep.className='mo-sweep'; d.body.appendChild(sweep); }
+    return sweep;
+  }
+  d.addEventListener('click', function(e){
+    var a=e.target.closest && e.target.closest('.fcard, .back');
+    if(!a || busy) return;
+    var href=a.getAttribute('href');
+    if(!href) return;
+    e.preventDefault(); e.stopPropagation();
+    busy=true;
+    if(a.classList.contains('fcard')) a.classList.add('mo-press');
+    var app=d.getElementById('app');
+    if(app) app.classList.add('mo-leave');
+    var sw=sweepEl();
+    sw.classList.remove('run'); void sw.offsetWidth; sw.classList.add('run');
+    setTimeout(function(){
+      pendingEnter=true;
+      location.hash=href;
+      if(app) app.classList.remove('mo-leave');
+    }, 300);
+    setTimeout(function(){ busy=false; if(a) a.classList.remove('mo-press'); }, 1100);
+  }, true);
 
   /* ---------- scroll-driven ---------- */
   var herotxt=d.querySelector('.herotxt'), ticking=false;
