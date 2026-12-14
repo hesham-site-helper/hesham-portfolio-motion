@@ -648,6 +648,14 @@ h1,h2,h3,.hero h1,.sec h2{-webkit-text-fill-color:currentColor!important;backgro
 /* --- v4: his old cover art is gold artwork; retint to the blue palette (duotone) --- */
 .cov img{filter:grayscale(1) sepia(1) hue-rotate(188deg) saturate(2.4) brightness(.9) contrast(1.06)}
 
+/* --- v4 phone nav fits 390px without clipping --- */
+@media (max-width:430px){
+  nav{padding:8px 10px!important}
+  nav .wrap{gap:4px!important}
+  nav b{font-size:13px!important}
+  nav a{font-size:12.5px!important;padding:8px 5px!important}
+}
+
 </style>
 </head><body>
 <nav><div class="wrap"><b>Hesham Khalaf</b><div><a href="#" onclick="location.hash='#/';document.getElementById('work').scrollIntoView();return false">Work</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
